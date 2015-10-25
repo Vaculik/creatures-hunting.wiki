@@ -1,0 +1,38 @@
+# Creatures hunting - information system
+## Project of PA165 Vývoj programových systémů v jazyce Java<br>
+Autumn 2015.
+
+**Task:** _After a nuclear disaster there are a lot of mutans, zombies and other creatures wandering through some areas of our world. A handful of survivals must defend themselves agains these creatures. There are available various kinds of weapons, each weapon has different useability against some monster. This system should enable storing information about monsters (name, height, weight, agility, ...), areas where the monsters live (name, description, area) and available weapons (name, gun-reach, ammunition used). Aministrator of the system should be able to perform CRUD operations on all entities. Ordinary user will use this system to record his experience which weapon could be efficiently used against the monster as well as to assign areas where the creature has been spotted._
+
+**Specification of the information system:** 
+* The system includes 4 (+1) entities: Creature, Area, Weapon, User (and WeaponType)
+
+Developers:<br>
+Martin Zbořil
+[IS MUNI](https://is.muni.cz/auth/osoba/409973)
+[LinkedIn](https://cz.linkedin.com/pub/martin-zbo%C5%99il/a7/693/4a8) <br>
+Karel Vaculík
+[IS MUNI](https://is.muni.cz/auth/osoba/357619)<br>
+Pavel Veselý
+[IS MUNI](https://is.muni.cz/auth/osoba/448290)<br>
+Jakub Mičulka
+[IS MUNI](https://is.muni.cz/auth/osoba/430626)<br>
+
+## First milestone:
+### Use case diagrams:
+* Whole system - roles Ordinary survival and Admin (and generalized Survival) <br>
+![Use Case - Creatures hunting](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Creatures%20hunting%20UC.jpg?raw=true)
+* Store information UC <br>
+![Store information UC](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Store%20information%20UC.jpg?raw=true)
+* Get information UC <br>
+![Get information UC](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Get%20information%20UC.jpg?raw=true)
+* CRUD operations UC <br>
+![CRUD](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/CRUD%20operations%20UC.jpg?raw=true)
+
+### Class diagram:
+![Class diagram](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Creatures%20hunting%20CLASS.jpg?raw=true)
+
+### Implemented requirements:
+* 4 entity - Creature, Area, Weapon, User
+* DAO layer and its implementation to each entity
+* Unit tests to each entity

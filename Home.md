@@ -26,8 +26,6 @@ Jakub Mičulka
 ![Store information UC](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Store%20information%20UC.jpg?raw=true)
 * Get information UC <br>
 ![Get information UC](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Get%20information%20UC.jpg?raw=true)
-* CRUD operations UC <br>
-![CRUD](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/CRUD%20operations%20UC.jpg?raw=true)
 
 ### Class diagram:
 ![Class diagram](https://github.com/Vaculik/creatures-hunting/blob/master/Diagrams/Creatures%20hunting%20CLASS.jpg?raw=true)

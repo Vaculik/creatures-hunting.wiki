@@ -18,6 +18,10 @@ Pavel Veselý
 Jakub Mičulka
 [IS MUNI](https://is.muni.cz/auth/osoba/430626)<br>
 
+## Second milestone:
+* Implemented Service (and Facade) Layer
+* The project split into three modules: Api,Service and Persistence layer
+
 ## First milestone:
 ### Use case diagrams:
 * Whole system - roles Ordinary survival and Admin (and generalized Survival) <br>

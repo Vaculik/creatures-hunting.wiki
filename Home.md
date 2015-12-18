@@ -18,6 +18,11 @@ Pavel Veselý
 Jakub Mičulka
 [IS MUNI](https://is.muni.cz/auth/osoba/430626)<br>
 
+## Third milestone:
+* Implemented web application for Creatures hunting information system
+* Implemented REST interface
+* Implemented login into the system
+
 ## Second milestone:
 * Implemented Service (and Facade) Layer
 * The project split into three modules: Api,Service and Persistence layer

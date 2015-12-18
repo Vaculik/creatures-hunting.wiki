@@ -14,6 +14,18 @@ The system is divided into 4 modules:<br>
 * Api layer<br>
 * WebApp layer - _includes REST layer_<br>
 
+The web of the system is divided into 5 parts.
+1. Home - basic information about the system.
+2. Creatures 
+- Users may display list of all creatures, the highest and the heaviest creatures.
+- More information about the creature is available after click on the chosen creature.
+- Users see creature type, height, eight and description.
+- Users see the most efficient weapons against the chosen creature and all creatures of the same type (may click on others creatures)
+- Admin may delete the creature
+3. 
+4.
+5.
+
 The fifth module (InitialData), which occurs in the system, only initializes the data in the database. 
 
 Developers:<br>

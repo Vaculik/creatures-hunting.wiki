@@ -7,6 +7,15 @@ Autumn 2015.
 **Specification of the information system:** 
 * The system includes 4 (+1) entities: Creature, Area, Weapon, User (and WeaponEfficiency)
 
+**About the information system**<br>
+The system is divided into 4 modules:<br>
+* Persistence layer<br>
+* Service layer<br>
+* Api layer<br>
+* WebApp layer - _includes REST layer_<br>
+
+The fifth module (InitialData), which occurs in the system, only initializes the data in the database. 
+
 Developers:<br>
 Martin Zbořil
 [IS MUNI](https://is.muni.cz/auth/osoba/409973)

@@ -13,20 +13,32 @@ The system is divided into 4 modules:<br>
 * Service layer<br>
 * Api layer<br>
 * WebApp layer - _includes REST layer_<br>
+<br>
+_The fifth module (InitialData), which occurs in the system, only initializes the data in the database._ <br><br>
+The web of the system is divided into 5 parts.<br>
+**1. Home** - basic information about the system.<br>
+**2. Creatures**<br>
+- Users may display list of all creatures, the highest and the heaviest creatures.<br>
+- More information about the creature is available after click on the chosen creature.<br>
+- Users see creature name, type, height, eight and description.<br>
+- Users see the most efficient weapons against the chosen creature and all creatures of the same type (may click on others creatures)<br>
+**3. Weapons**<br>
+- Users may display list of all weapons.<br>
+- More information about the weapon is available after click on the chosen weapon.<br>
+- Users see weapon name, type, description, ammo type and range.<br>
+- Users see the creatures which are the weapons the most efficient to, all weapon with the same type and with the same ammo type.<br>
+**4. Area**<br>
+- Users may display list of all areas, the areas with no or any creature and the areas where are creatures the most and the fewest.<br>
+- More information about the area is available after click on the chosen area.<br>
+- Users see area name, description and list of creatures which are in the area.<br>
+**5. Users**<br>
+- Users may display list of all users, men, women, ordinary users and admins. <br>
+- More information about the user is available after click on the chosen user.<br>
+- Users see user name, username, type, sex and date of birth.<br>
+<br><br>
 
-The web of the system is divided into 5 parts.
-1. Home - basic information about the system.
-2. Creatures 
-- Users may display list of all creatures, the highest and the heaviest creatures.
-- More information about the creature is available after click on the chosen creature.
-- Users see creature type, height, eight and description.
-- Users see the most efficient weapons against the chosen creature and all creatures of the same type (may click on others creatures)
-- Admin may delete the creature
-3. 
-4.
-5.
+_Admin may edit and delete each element._<br>
 
-The fifth module (InitialData), which occurs in the system, only initializes the data in the database. 
 
 Developers:<br>
 Martin Zbořil

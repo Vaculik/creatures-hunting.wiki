@@ -52,3 +52,5 @@ Jakub Mičulka
 * 4 entities - Creature, Area, Weapon, User
 * DAO layer and its implementation to each entity
 * Unit tests to each entity
+
+The instructions for running the system are in the README file. 

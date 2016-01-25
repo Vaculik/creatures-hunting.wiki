@@ -40,6 +40,7 @@ The web of the system is divided into 5 parts.<br>
 - Users see user name, username, type, sex and date of birth.<br><br>
 _Admin may edit and delete each element._<br>
 
+The instructions for running the system are in the README file. 
 
 Developers:<br>
 Martin Zbořil
@@ -78,4 +79,3 @@ Jakub Mičulka
 * DAO layer and its implementation to each entity
 * Unit tests to each entity
 
-The instructions for running the system are in the README file. 
